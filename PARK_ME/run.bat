@@ -1,0 +1,3 @@
+@echo off
+java -cp "bin;mysql-connector-j-9.1.0/mysql-connector-j-9.1.0.jar" Main
+pause
